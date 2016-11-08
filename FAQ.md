@@ -8,3 +8,11 @@ Work is similar to that of all the classes that inherit from the UMonoActorCompo
 
 All UnrelEngine.dll API are the same as the UnrelEngine4 C++ API,you can get it from unreal engine 4 official documents.
 [ue4 official documents](https://docs.unrealengine.com/latest/INT/API/index.html)
+
+## Can it work with the blueprint?
+
+Yes,all c# class that inherit from the UMonoActorComponent will be automatically exported as a blueprint.
+
+## Can it work with the c++?
+
+Yes,but it is not recommended.Because almost all of the c++ classes can be accessed via C#
