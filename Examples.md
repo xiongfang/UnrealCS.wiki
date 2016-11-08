@@ -1,6 +1,4 @@
 - [[File System]]
 - [[Network]]
-- [[Event System & UMG]]
-- [[Load Map]]
 - [[UMG Event]]
 - [[Physic]]
