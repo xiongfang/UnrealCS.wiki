@@ -1,2 +1,2 @@
-- [[Getting start]]
-- [[Demo.zip]]
+- [[Getting Start]]
+- [[Package Game]]
