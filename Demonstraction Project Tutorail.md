@@ -3,16 +3,19 @@
 这个示例是基于ThirdPerson 蓝图工程创建的，只做了一点点修改。
 
 包含地图：
-Engine.umap (Persistent Level)
-UI.umap (sublevel1)
-ThirdPersonExampleMap.umap (sublevel2)
+
+- Engine.umap (Persistent Level)
+- UI.umap (sublevel1)
+- ThirdPersonExampleMap.umap (sublevel2)
+
 
 包含组件（用C#写的）
-Engine
-MainUI
-MyCharacter
-MyPlayerController
-LightFade
+
+- Engine
+- MainUI
+- MyCharacter
+- MyPlayerController
+- LightFade
 
 流程：
 1.Engine.umap 包含Engine Actor，这个Actor包含Engine组件。Engine组件的生命周期存在于整个游戏的生命周期。
