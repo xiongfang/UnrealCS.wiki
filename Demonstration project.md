@@ -1,2 +1,3 @@
 - [Demo.zip](http://112.74.77.42/Wiki/Demo.zip)
-- [[Demonstraction Project Tutorail]]
+- [[DemoTutorail-English]](English)
+- [[DemoTutorail-Chinese]](жпнд)
