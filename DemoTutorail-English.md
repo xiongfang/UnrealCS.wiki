@@ -194,15 +194,15 @@ After the start of the game, in the Engine.BeginPlay function, load UI map
 
 Skills include:
 
-Disable player input
+- Disable player input
 
-Play a sword light
+- Play a sword light
 
-The ghost sword play effects
+- The ghost sword play effects
 
-Play space distortion effects
+- Play space distortion effects
 
-Play the camera shake effect
+- Play the camera shake effect
 
 ```cs	
 	/// <summary>
