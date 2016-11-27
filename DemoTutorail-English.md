@@ -1,15 +1,14 @@
-# Demo prorect tortorail
+ï»¿# Demo prorect tortorail
 
-Õâ¸öÊ¾ÀıÊÇ»ùÓÚThirdPerson À¶Í¼¹¤³Ì´´½¨µÄ£¬Ö»×öÁËÒ»µãµãĞŞ¸Ä¡£
+## This example is based on the ThirdPerson blueprint project created, only a little bit of modification.
 
-°üº¬µØÍ¼£º
+Include mapï¼š
 
 - Engine.umap (Persistent Level)
 - UI.umap (sublevel1)
 - ThirdPersonExampleMap.umap (sublevel2)
 
-
-°üº¬×é¼ş£¨ÓÃC#Ğ´µÄ£©
+Contains components (written in C#)
 
 - Engine
 - MainUI
@@ -17,9 +16,10 @@
 - MyPlayerController
 - LightFade
 
-Á÷³Ì£º
-1.Engine.umap °üº¬Engine Actor£¬Õâ¸öActor°üº¬Engine×é¼ş¡£Engine×é¼şµÄÉúÃüÖÜÆÚ´æÔÚÓÚÕû¸öÓÎÏ·µÄÉúÃüÖÜÆÚ¡£
-Æô¶¯ÓÎÏ·ºó£¬ÔÚEngine.BeginPlayº¯ÊıÖĞ£¬¼ÓÔØUIµØÍ¼
+## Technological process:
+
+1.Engine.umap Contains Actor Engine, this Actor contains Engine componentsã€‚The life cycle of a Engine component exists in the life cycle of the entire game.ã€‚
+After the start of the game, in the Engine.BeginPlay function, load UI map
 
 ```cs
         /// <summary>
@@ -35,7 +35,7 @@
             UGameplayStatics.LoadStreamLevel(this, "UI",true,false, Info);
         }
 ```
-2.UI.umap °üº¬UI Actor,Õâ¸öActor°üº¬MainUI×é¼ş¡£Õâ¸ö×é¼ş´¦ÀíUIÊÂ¼ş¡£
+2.UI.umap contains Actor UI, this Actor contains MainUI components. This component handles UI events.
 ```cs
     /// <summary>
     /// Main Scene UI
@@ -165,7 +165,7 @@
 
 ```
 
-3.µã»÷¿ªÊ¼ÓÎÏ·°´Å¥£¬¼ÓÔØThirdPersonExampleMapµØÍ¼£¬ÔÚMyCharacter×é¼şµÄBeginPlay·½·¨ÖĞ£¬¸ø½ÇÉ«´´½¨ÁËÎäÆ÷ºÍ¶ÜÅÆ
+3.Click on the start button, load ThirdPersonExampleMap map, in the MyCharacter component of the BeginPlay method, creating a weapon and a shield for the character 
 ```cs
     public class MyCharacter:UMonoActorComponent
     {
@@ -190,14 +190,19 @@
         }
     }
 ```
-4.ÔÚMyPlayerController×é¼şµÄTick·½·¨ÖĞ£¬¼à²âÍæ¼ÒÊÇ·ñ°´ÏÂJ¼ü£¬Èç¹û°´ÏÂÁËJ¼ü£¬ÔòÊ¹ÓÃ¼¼ÄÜ
+4.In the MyPlayerController component of the Tick method, to monitor whether the player presses the J key, if you press the J key, then the use of skills
 
-¼¼ÄÜµÄ±íÏÖ°üÀ¨£º
-½ûÓÃÍæ¼ÒÊäÈë
-²¥·ÅÒ»¸öµ¶¹â
-²¥·Å½£µÄ²ĞÓ°ÌØĞ§
-²¥·Å¿Õ¼äÅ¤ÇúÌØĞ§
-²¥·ÅÏà»úÕğ¶¯Ğ§¹û
+Skills include:
+
+Disable player input
+
+Play a sword light
+
+The ghost sword play effects
+
+Play space distortion effects
+
+Play the camera shake effect
 
 ```cs	
 	/// <summary>
@@ -260,7 +265,7 @@
         }
 ```
 
-5.ÔÚµ¶¹âĞ§¹ûµÄ¸üĞÂ×é¼şÖĞ£¨LightFade£©£¬ÈÃ¹âÔ´²úÉúÒ»¸öÉÁ¹âĞ§¹û
+5.In the component (LightFade) Tick method, update the sword light effect, so that the light source to produce a flash effect
 ```cs
     /// <summary>
     /// Fade Light In And Out

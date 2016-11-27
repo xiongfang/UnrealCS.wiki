@@ -1,14 +1,15 @@
-# Demo prorect tortorail
+﻿# Demo prorect tortorail
 
-## This example is based on the ThirdPerson blueprint project created, only a little bit of modification.
+这个示例是基于ThirdPerson 蓝图工程创建的，只做了一点点修改。
 
-Include map��
+包含地图：
 
 - Engine.umap (Persistent Level)
 - UI.umap (sublevel1)
 - ThirdPersonExampleMap.umap (sublevel2)
 
-Contains components (written in C#)
+
+包含组件（用C#写的）
 
 - Engine
 - MainUI
@@ -16,10 +17,9 @@ Contains components (written in C#)
 - MyPlayerController
 - LightFade
 
-## Technological process:
-
-1.Engine.umap Contains Actor Engine, this Actor contains Engine components��The life cycle of a Engine component exists in the life cycle of the entire game.��
-After the start of the game, in the Engine.BeginPlay function, load UI map
+流程：
+1.Engine.umap 包含Engine Actor，这个Actor包含Engine组件。Engine组件的生命周期存在于整个游戏的生命周期。
+启动游戏后，在Engine.BeginPlay函数中，加载UI地图
 
 ```cs
         /// <summary>
@@ -35,7 +35,7 @@ After the start of the game, in the Engine.BeginPlay function, load UI map
             UGameplayStatics.LoadStreamLevel(this, "UI",true,false, Info);
         }
 ```
-2.UI.umap contains Actor UI, this Actor contains MainUI components. This component handles UI events.
+2.UI.umap 包含UI Actor,这个Actor包含MainUI组件。这个组件处理UI事件。
 ```cs
     /// <summary>
     /// Main Scene UI
@@ -165,7 +165,7 @@ After the start of the game, in the Engine.BeginPlay function, load UI map
 
 ```
 
-3.Click on the start button, load ThirdPersonExampleMap map, in the MyCharacter component of the BeginPlay method, creating a weapon and a shield for the character 
+3.点击开始游戏按钮，加载ThirdPersonExampleMap地图，在MyCharacter组件的BeginPlay方法中，给角色创建了武器和盾牌
 ```cs
     public class MyCharacter:UMonoActorComponent
     {
@@ -190,19 +190,14 @@ After the start of the game, in the Engine.BeginPlay function, load UI map
         }
     }
 ```
-4.In the MyPlayerController component of the Tick method, to monitor whether the player presses the J key, if you press the J key, then the use of skills
+4.在MyPlayerController组件的Tick方法中，监测玩家是否按下J键，如果按下了J键，则使用技能
 
-Skills include:
-
-Disable player input
-
-Play a sword light
-
-The ghost sword play effects
-
-Play space distortion effects
-
-Play the camera shake effect
+技能的表现包括：
+禁用玩家输入
+播放一个刀光
+播放剑的残影特效
+播放空间扭曲特效
+播放相机震动效果
 
 ```cs	
 	/// <summary>
@@ -265,7 +260,7 @@ Play the camera shake effect
         }
 ```
 
-5.In the component (LightFade) Tick method, update the sword light effect, so that the light source to produce a flash effect
+5.在刀光效果的更新组件中（LightFade），让光源产生一个闪光效果
 ```cs
     /// <summary>
     /// Fade Light In And Out

@@ -1,3 +1,3 @@
-- [Demo.zip](http://112.74.77.42/Wiki/Demo.zip)
+ï»¿- [Demo.zip](http://112.74.77.42/Wiki/Demo.zip)
 - [[DemoTutorail-English]](English)
-- [[DemoTutorail-Chinese]](ÖÐÎÄ)
+- [[DemoTutorail-Chinese]](ä¸­æ–‡)
