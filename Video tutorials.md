@@ -1,2 +1,2 @@
-- [Getting Start](http://v.youku.com/v_show/id_XMTgxMTUxMjQ3Mg==.html?from=s1.8-1-1.2&spm=a2h0k.8191407.0.0)
-- [[Package Game]]
+- [Getting Start](http://v.youku.com/v_show/id_XMTgzNjk2ODY5Mg==.html)
+- [Package Game](http://v.youku.com/v_show/id_XMTgzNzA0MzcwOA==.html)
